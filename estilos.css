@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Bolivia — Corazón de Sudamérica</title>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@700&family=Open+Sans&display=swap');
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Open Sans', sans-serif;
+      background-color: #f4f4f4;
+      color: #333;
+    }
+
+    #main-header {
+      background: linear-gradient(to right, #D52B1E, #F9E000, #007934);
+      color: white;
+      padding: 40px;
+      text-align: center;
+      text-shadow: 2px 2px 4px rgba(0,0,0,0.5);
+    }
+
+    #main-header h1 {
+      font-family: 'Montserrat', sans-serif;
+      font-size: 3rem;
+      letter-spacing: 5px;
+    }
+
+    #main-header p {
+      margin-top: 10px;
+      font-size: 1.1rem;
+      opacity: 0.9;
+    }
+
+    #hero {
+      background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)),
+        url('https://images.unsplash.com/photo-1544413647-ad34800e28d5?q=80&w=1000') no-repeat center/cover;
+      height: 400px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: white;
+      text-align: center;
+    }
+
+    .hero-content h2 {
+      font-size: 2.5rem;
+      margin-bottom: 20px;
+      font-family: 'Montserrat', sans-serif;
+    }
+
+    .hero-content p {
+      font-size: 1.1rem;
+      margin-bottom: 30px;
+      max-width: 500px;
+    }
+
+    .btn-primary {
+      background-color: #F9E000;
+      color: #333;
+      padding: 10px 25px;
+      text-decoration: none;
+      border-radius: 50px;
+      font-weight: bold;
+      transition: 0.3s;
+      display: inline-block;
+    }
+
+    .btn-primary:hover {
+      background-color: #D52B1E;
+      color: white;
+    }
+
+    .section-title {
+      text-align: center;
+      padding: 40px 20px 10px;
+      font-family: 'Montserrat', sans-serif;
+      font-size: 1.8rem;
+      color: #333;
+    }
+
+    .regiones {
+      display: flex;
+      justify-content: space-around;
+      padding: 30px 50px 50px;
+      gap: 20px;
+      flex-wrap: wrap;
+    }
+
+    .card {
+      background-color: white;
+      padding: 20px;
+      border-radius: 15px;
+      width: 30%;
+      min-width: 240px;
+      text-align: center;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+      transition: 0.4s;
+      border-bottom: 5px solid #007934;
+    }
+
+    #card-occidente { border-color: #D52B1E; }
+    #card-valles    { border-color: #F9E000; }
+    #card-oriente   { border-color: #007934; }
+
+    .card:hover {
+      transform: translateY(-10px);
+      box-shadow: 0 12px 20px rgba(0,0,0,0.2);
+      background-color: #fffdf0;
+    }
+
+    .card-icon {
+      font-size: 3rem;
+      margin-bottom: 15px;
+    }
+
+    .card h3 {
+      font-family: 'Montserrat', sans-serif;
+      font-size: 1.3rem;
+      margin-bottom: 10px;
+      color: #222;
+    }
+
+    .card p {
+      font-size: 0.95rem;
+      line-height: 1.6;
+      color: #555;
+      margin-bottom: 15px;
+    }
+
+    footer {
+      background-color: #333;
+      color: white;
+      padding: 20px;
+      text-align: center;
+    }
+
+    footer p {
+      font-size: 0.9rem;
+      opacity: 0.8;
+    }
+  </style>
+</head>
+<body>
+
+  <header id="main-header">
+    <h1>BOLIVIA</h1>
+    <p>Corazón de Sudamérica — Tierra de contrastes y maravillas</p>
+  </header>
+
+  <section id="hero">
+    <div class="hero-content">
+      <h2>Descubre lo Extraordinario</h2>
+      <p>Desde el Salar de Uyuni hasta la Amazonía, Bolivia te espera con paisajes únicos en el mundo.</p>
+      <a href="#regiones" class="btn-primary">Explorar Regiones</a>
+    </div>
+  </section>
+
+  <h2 class="section-title">Las Tres Grandes Regiones</h2>
+
+  <section class="regiones" id="regiones">
+
+    <div class="card" id="card-occidente">
+      <div class="card-icon">🏔️</div>
+      <h3>Occidente</h3>
+      <p>El altiplano boliviano alberga el majestuoso Lago Titicaca, el Salar de Uyuni y la histórica ciudad de La Paz, sede de gobierno a más de 3.600 m de altitud.</p>
+    </div>
+
+    <div class="card" id="card-valles">
+      <div class="card-icon">🌄</div>
+      <h3>Valles</h3>
+      <p>Cochabamba y Sucre destacan en esta región de clima templado, viñedos, gastronomía rica y la capital constitucional del país, ciudad patrimonio de la humanidad.</p>
+    </div>
+
+    <div class="card" id="card-oriente">
+      <div class="card-icon">🌿</div>
+      <h3>Oriente</h3>
+      <p>Santa Cruz de la Sierra es el motor económico del país. La región alberga una increíble biodiversidad amazónica, pantanales y las misiones jesuíticas de Chiquitanía.</p>
+    </div>
+
+  </section>
+
+  <footer>
+    <p>© 2025 Turismo Bolivia — Hecho con ❤️ para explorar nuestro país</p>
+  </footer>
+
+</body>
+</html>
